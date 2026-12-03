@@ -3,11 +3,12 @@ This repository contains the scripts used to process the MiSeq raw files using t
 pmartinez@senckenberg.de
 skhodami@senckenberg.de
 
-System requirements
+#System requirements
 The scripts are writen in bash and R language and have only be tested on a Linux computers.
 For bash there is no system requirements for R we tested on versions R.3.x.x or above 
 
-Software dependencies:
+#Software dependencies:
+
 1.) NCBI BLAST+ tools 
 Follow instructions here: https://blast.ncbi.nlm.nih.gov/doc/blast-help/downloadblastdata.html
 
@@ -21,9 +22,26 @@ Follow instructions here: https://jgi.doe.gov/data-and-tools/bbtools/bb-tools-us
 4.) R-package DADA2 and its internal dependencies
 Follow instructions here: https://benjjneb.github.io/dada2/dada-installation.html
 
-The pipeline consists of folling steps:
+
+#The pipeline consists of folling steps:
+
 1.) Process the raw reads in R using the DADA2 package using the script SGN_dada2_batch_V1V2.r
 This script follows the DADA2 tutorial: https://benjjneb.github.io/dada2/tutorial.html
+
+2.) Use the script SGNpipeline_dada2_V1V2.sh to blast the ASVs against a local copy of Genebank
+
+The script will 
+a.) blast agains a local Blast Database
+b.) retrieve a user defined number of the best hits (default is 10)
+c.) deduplicate blast results
+d.) exclude hits with low taxonomic resolution
+e.) retrieve full sequences with accession numbers
+f.) create a reference library concatenating blast hits with your own library
+g.) create a new blast database with the combined reference library
+h.) blast agains the new database
+i.) create a comunity table with rows being the ASVs and columns the samples
+j.) annotate the ASVs with best blast hit accession number, taxonomic group, species name, query coverage, percent identity, e-value, query length
+
 
 Instructions
 SGN pipeline for mapping dada2 results to blast hits
