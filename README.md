@@ -63,32 +63,18 @@ j.) annotate the ASVs with best blast hit accession number, taxonomic group, spe
 
 # Instructions
 1.)  create 5 subfolders
+
  /scripts (holding the scripts, execute the master script from this directory)
+
  /input (save the dada2 files here)
+
  /output for hoding the output files (note that they will be overwritten if present)
+
  /output/blast inside the output folder for holding the output of blast and the final Taxon table
+
  /blastdb for holding your blast databases and own library in fasta format
 
+2.) edit the header of the script to match your paths and requierements
 
-
-
-
-The scripts needs a local copy of the desidered Genbank database in blastdb format.
-use:
- the R-package DADA2 
-Versions the software has been tested on
-Any required non-standard hardware
-2.  Installation guide
-Instructions
-Typical install time on a "normal" desktop computer
-3.  Demo
-Instructions to run on data
-Expected output
-Expected run time for demo on a "normal" desktop computer
-4.  Instructions for use
-How to run the software on your data
-(OPTIONAL) Reproduction instructions
-
-We encourage you to include instructions for reproducing all the quantitative results in the manuscript.
-
+3.) run masterscript.sh from the /scripts folder.
 
