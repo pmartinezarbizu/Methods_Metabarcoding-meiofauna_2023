@@ -3,11 +3,11 @@ This repository contains the scripts used to process the MiSeq raw files using t
 pmartinez@senckenberg.de
 skhodami@senckenberg.de
 
-#System requirements
+# System requirements
 The scripts are writen in bash and R language and have only be tested on a Linux computers.
 For bash there is no system requirements for R we tested on versions R.3.x.x or above 
 
-#Software dependencies:
+# Software dependencies:
 
 1.) NCBI BLAST+ tools 
 
@@ -27,7 +27,7 @@ Follow instructions here: https://jgi.doe.gov/data-and-tools/bbtools/bb-tools-us
 Follow instructions here: https://benjjneb.github.io/dada2/dada-installation.html
 
 
-#The pipeline consists of folling steps:
+# The pipeline consists of folling steps:
 
 1.) Process the raw reads in R using the DADA2 package using the script SGN_dada2_batch_V1V2.r
 This script follows the DADA2 tutorial: https://benjjneb.github.io/dada2/tutorial.html
@@ -45,6 +45,9 @@ g.) create a new blast database with the combined reference library
 h.) blast agains the new database
 i.) create a comunity table with rows being the ASVs and columns the samples
 j.) annotate the ASVs with best blast hit accession number, taxonomic group, species name, query coverage, percent identity, e-value, query length
+
+
+
 
 
 Instructions
