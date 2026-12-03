@@ -10,16 +10,20 @@ For bash there is no system requirements for R we tested on versions R.3.x.x or 
 #Software dependencies:
 
 1.) NCBI BLAST+ tools 
+
 Follow instructions here: https://blast.ncbi.nlm.nih.gov/doc/blast-help/downloadblastdata.html
 
 2.) A BLAST database (local copy of NCBI nt database)
+
 Use update_blastdb.pl from the NCBI BLAST+ suite to download and automatically decompress the current nt volumes.
 Alternatively, pull nt.*.tar.gz files directly from the NCBI FTP site (ftp.ncbi.nlm.nih.gov/blast/db/) 
 
 3.) To trim adapters we use bbmap
+
 Follow instructions here: https://jgi.doe.gov/data-and-tools/bbtools/bb-tools-user-guide/
 
 4.) R-package DADA2 and its internal dependencies
+
 Follow instructions here: https://benjjneb.github.io/dada2/dada-installation.html
 
 
