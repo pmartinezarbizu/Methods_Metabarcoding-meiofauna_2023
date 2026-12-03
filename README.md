@@ -1,7 +1,61 @@
 # Methods_Metabarcoding-meiofauna_2023
-This repository contains the files used to process the Miseq files for the paper "Community metabarcoding is robust to sampling device bias.
-A case study comparing Multicorer vs Van Veen Grab samples for monitoring marine meiofauna in the North Sea."
+This repository contains the scripts used to process the MiSeq raw files using the pipeline of scripts coded by Pedro Martinez Arbizu & Sahar Khodami.
+pmartinez@senckenberg.de
+skhodami@senckenberg.de
 
-Hello test
+System requirements
+The scripts are writen in bash and R language and have only be tested on a Linux computers.
+For bash there is no system requirements for R we tested on versions R.3.x.x or above 
+
+Software dependencies:
+1.) NCBI BLAST+ tools 
+Follow instructions here: https://blast.ncbi.nlm.nih.gov/doc/blast-help/downloadblastdata.html
+
+2.) A BLAST database (local copy of NCBI nt database)
+Use update_blastdb.pl from the NCBI BLAST+ suite to download and automatically decompress the current nt volumes.
+Alternatively, pull nt.*.tar.gz files directly from the NCBI FTP site (ftp.ncbi.nlm.nih.gov/blast/db/) 
+
+3.) To trim adapters we use bbmap
+Follow instructions here: https://jgi.doe.gov/data-and-tools/bbtools/bb-tools-user-guide/
+
+4.) R-package DADA2 and its internal dependencies
+Follow instructions here: https://benjjneb.github.io/dada2/dada-installation.html
+
+The pipeline consists of folling steps:
+1.) Process the raw reads in R using the DADA2 package using the script SGN_dada2_batch_V1V2.r
+This script follows the DADA2 tutorial: https://benjjneb.github.io/dada2/tutorial.html
+
+Instructions
+SGN pipeline for mapping dada2 results to blast hits
+# create 5 subfolders
+# /scripts (holding the scripts, execute from this directory)
+# /input (save the dada2 files here)
+# /output for hoding the output files (note that they will be overwritten if present)
+# /output/blast inside the output folder for holding the output of blast and the final Taxon table
+# /blastdb for holding your blast databases and own library in fasta format
+#
+#
+
+
+
+
+
+The scripts needs a local copy of the desidered Genbank database in blastdb format.
+use:
+ the R-package DADA2 
+Versions the software has been tested on
+Any required non-standard hardware
+2.  Installation guide
+Instructions
+Typical install time on a "normal" desktop computer
+3.  Demo
+Instructions to run on data
+Expected output
+Expected run time for demo on a "normal" desktop computer
+4.  Instructions for use
+How to run the software on your data
+(OPTIONAL) Reproduction instructions
+
+We encourage you to include instructions for reproducing all the quantitative results in the manuscript.
 
 

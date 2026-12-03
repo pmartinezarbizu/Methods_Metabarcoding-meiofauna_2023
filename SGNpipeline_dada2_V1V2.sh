@@ -9,7 +9,7 @@
 # /input (save the dada2 files here)
 # /output for hoding the output files (note that they will be overwritten if present)
 # /output/blast inside the output folder for holding the output of blast and the final Taxon table
-# /blastdb for holding your blast databases and own library
+# /blastdb for holding your blast databases and own library in fasta format
 #
 #
 #	edit variable THREADS = number of threads or cores for parallel computing
@@ -36,11 +36,10 @@
 	#GENE=COI
 # options for blast
 	NBALIGN=10 # how many hits to keep from genebank blast
-	#OWNLIB=Ref_Lib_18S_270519.fasta  # the name of your own library concatenated with genebank blast hits
-	#OWNLIB=Ref_Lib_18S_220920.fasta
+	#OWNLIB=   # the name of your own library to concatenate with genebank blast hits
 	OWNLIB=Ref_Lib_18S_060421.fasta
 
-
+# directory for blastn execuztable and blast database(s) 
 	BLASTP='/usr/bin'
 	BLASTDB='/Dataexchange/blastn'
 #####################################
