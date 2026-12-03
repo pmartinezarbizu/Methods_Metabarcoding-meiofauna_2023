@@ -27,10 +27,20 @@ Follow instructions here: https://jgi.doe.gov/data-and-tools/bbtools/bb-tools-us
 Follow instructions here: https://benjjneb.github.io/dada2/dada-installation.html
 
 
-# The pipeline consists of folling steps:
+# The pipeline consists of following steps:
 
 1.) Process the raw reads in R using the DADA2 package using the script SGN_dada2_batch_V1V2.r
 This script follows the DADA2 tutorial: https://benjjneb.github.io/dada2/tutorial.html
+This script will produce 3 files:
+
+#export the track data
+trackdada2.cvs
+
+#export the dada2 Asv sequences
+nonchim.dada2.txt
+
+#export the DADA2 community table
+full.nonchim.dada2.txt
 
 2.) Use the script SGNpipeline_dada2_V1V2.sh to blast the ASVs against a local copy of Genebank
 
@@ -46,20 +56,18 @@ h.) blast agains the new database
 i.) create a comunity table with rows being the ASVs and columns the samples
 j.) annotate the ASVs with best blast hit accession number, taxonomic group, species name, query coverage, percent identity, e-value, query length
 
+3.) continue analyses with package dada2pp https://github.com/pmartinezarbizu/dada2pp
 
 
 
 
-Instructions
-SGN pipeline for mapping dada2 results to blast hits
-# create 5 subfolders
-# /scripts (holding the scripts, execute from this directory)
-# /input (save the dada2 files here)
-# /output for hoding the output files (note that they will be overwritten if present)
-# /output/blast inside the output folder for holding the output of blast and the final Taxon table
-# /blastdb for holding your blast databases and own library in fasta format
-#
-#
+# Instructions
+1.)  create 5 subfolders
+ /scripts (holding the scripts, execute the master script from this directory)
+ /input (save the dada2 files here)
+ /output for hoding the output files (note that they will be overwritten if present)
+ /output/blast inside the output folder for holding the output of blast and the final Taxon table
+ /blastdb for holding your blast databases and own library in fasta format
 
 
 

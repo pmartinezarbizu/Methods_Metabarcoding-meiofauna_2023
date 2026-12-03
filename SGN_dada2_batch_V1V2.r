@@ -7,7 +7,7 @@
 # dada2 commands based on https://benjjneb.github.io/dada2/tutorial.html
 
 # USE like this:
-# nohup Rscript --vanilla SGN_dada2_batch.r &
+# nohup Rscript --vanilla SGN_dada2_batch_V1V2.r &
  
 
 ##########################################
